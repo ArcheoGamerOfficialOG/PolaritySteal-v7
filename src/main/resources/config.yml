@@ -1,0 +1,58 @@
+# PolaritySteal config
+# Effects use Minecraft keys. Level +N gives the first N effects of "positive".
+# Level -N gives the first N effects of "negative". Order = unlock order.
+
+# true  = every death costs the victim 1 point (fall, lava, mobs, etc.)
+# false = only deaths caused by another player cost a point
+lose-point-on-any-death: false
+
+# Effect strength: 0 = level I
+effect-amplifier: 2
+
+positive:
+  - speed
+  - strength
+  - resistance
+  - regeneration
+  - haste
+  - jump_boost
+  - fire_resistance
+  - night_vision
+  - water_breathing
+  - health_boost
+
+negative:
+  - slowness
+  - weakness
+  - mining_fatigue
+  - hunger
+  - unluck
+  - nausea
+  - darkness
+  - blindness
+  - poison
+  - wither
+
+# ---- Polarity Point item ----
+item:
+  material: ECHO_SHARD     # what the Polarity Point looks like
+
+withdraw:
+  # false = /polarity withdraw only works down to level 0
+  # true  = players can withdraw down to -10
+  allow-below-zero: true
+
+recipe:
+  enabled: true
+  shape:
+    - "DND"
+    - "GSG"
+    - "DND"
+  ingredients:
+    D: DIAMOND_BLOCK
+    N: NETHERITE_INGOT
+    G: GOLD_BLOCK
+    S: NETHER_STAR
+
+# Level a player is reset to when banned for exceeding -10 (so they return fresh when revived)
+revive-level: 0

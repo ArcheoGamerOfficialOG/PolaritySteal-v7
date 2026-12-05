@@ -1,0 +1,20 @@
+name: PolaritySteal
+version: '${version}'
+main: dev.arcsmp.polaritysteal.PolaritySteal
+api-version: '26.1.2'
+description: ARC SMP Season 1 - polarity levels from -10 to +10 with stacking potion effects.
+authors: [ARC SMP]
+
+commands:
+  polarity:
+    description: View or manage polarity levels.
+    usage: "/polarity [player] | withdraw <amount> | revive <player> | recipe <item>"
+    aliases: [pol]
+
+permissions:
+  polaritysteal.view.others:
+    description: View other players' polarity.
+    default: true
+  polaritysteal.admin:
+    description: Set/reset polarity and reload config.
+    default: op
